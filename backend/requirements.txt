@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+supabase==2.10.0
+openai==1.58.1
+rq==2.0.0
+redis==5.2.1
+docling==2.15.0
+unstructured[pdf]==0.16.12
+pdf2image==1.17.0
+pytesseract==0.3.13
+Pillow==11.0.0
+pydantic-settings==2.7.0
+sentry-sdk[fastapi]==2.19.2
+httpx<0.28.0,>=0.26.0
+python-dotenv==1.0.1
